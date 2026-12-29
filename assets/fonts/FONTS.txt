@@ -1,0 +1,12 @@
+The fonts in this folder are subsets made by tools/i18n/pixel_font.py, each a Modified Version under the
+SIL Open Font License 1.1, renamed as the licence asks.
+
+pixel.woff2, pixel-bold.woff2 (Korean and English) and pixel-ja.woff2, pixel-ja-bold.woff2 (Japanese):
+  "Undergrid Pixel", a subset of Galmuri11 v2.40.4 by Lee Minseo (https://github.com/quiple/galmuri).
+  The Japanese bold face draws the kana and kanji Galmuri11's bold face lacks as its regular glyphs one pixel bolder.
+  Licence: LICENSE-pixel-font.txt (SIL OFL 1.1).
+
+body-ja.woff2, body-ja-bold.woff2 (Japanese):
+  "Undergrid Sans JP", a subset of Noto Sans JP by Google (from Source Han Sans by Adobe, with Reserved Font Name
+  'Source'; https://github.com/google/fonts/tree/main/ofl/notosansjp), instanced at weights 400 and 700.
+  Licence: LICENSE-body-font-ja.txt (SIL OFL 1.1).

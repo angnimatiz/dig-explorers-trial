@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0d12" />
+    <title>탐험대 시험판</title>
+    <meta name="robots" content="noindex,nofollow" />
+    <meta property="og:title" content="탐험대 시험판" />
+    <meta property="og:description" content="7층 새 그림과 새 조작을 먼저 해 보세요" />
+    <meta property="og:image" content="https://angnimatiz.github.io/dig-explorers-trial/preview.jpg" />
+    <meta property="og:url" content="https://angnimatiz.github.io/dig-explorers-trial/" />
+    <script>
+      (function () {
+        try {
+          if (/[?&]new\b/.test(location.search)) Object.keys(localStorage).filter(function (k) { return k.indexOf('undergrid.') === 0; }).forEach(function (k) { localStorage.removeItem(k); });
+          if (location.search) history.replaceState(null, '', location.pathname);
+          if (localStorage.getItem('undergrid.progress.v1') === null) {
+            var save = {"undergrid.progress.v1":{"runs":90,"opened":["subway","sewer","mine","bunker","crystal","lake","fossil"],"comics":["subway","sewer","mine","bunker","crystal","lake","fossil","intro","robot","opening"],"told":["tip:skills","tip:house","tip:tools","tip:levels","tip:decor","tip:gems","tip:bag","tip:skillUps","tip:buddy","note:first","note:radio","note:trio_photo","daily:told","daily:news","breath","faint","pools","novelty:boulders","novelty:escape","novelty:critters","novelty:locks","novelty:deepgold","look:fossil-1","look:fossil-2","room:shop","room:workshop","tier:base:1","tier:base:2","tier:base:3","tier:base:4","tier:shop:1","tier:shop:2","tier:shop:3","tier:shop:4","tier:workshop:1","tier:workshop:2","tier:workshop:3","tier:workshop:4","tier:book:1","tier:book:2","tier:book:3","tier:book:4"],"stamps":0,"stars":{"subway:1":3,"subway:2":3,"subway:3":3,"subway:4":3,"subway:5":3,"subway:6":3,"subway:7":3,"subway:8":3,"subway:9":3,"subway:10":3,"sewer:1":3,"sewer:2":3,"sewer:3":3,"sewer:4":3,"sewer:5":3,"sewer:6":3,"sewer:7":3,"sewer:8":3,"sewer:9":3,"sewer:10":3,"mine:1":3,"mine:2":3,"mine:3":3,"mine:4":3,"mine:5":3,"mine:6":3,"mine:7":3,"mine:8":3,"mine:9":3,"mine:10":3,"bunker:1":3,"bunker:2":3,"bunker:3":3,"bunker:4":3,"bunker:5":3,"bunker:6":3,"bunker:7":3,"bunker:8":3,"bunker:9":3,"bunker:10":3,"crystal:1":3,"crystal:2":3,"crystal:3":3,"crystal:4":3,"crystal:5":3,"crystal:6":3,"crystal:7":3,"crystal:8":3,"crystal:9":3,"crystal:10":3,"lake:1":3,"lake:2":3,"lake:3":3,"lake:4":3,"lake:5":3,"lake:6":3,"lake:7":3,"lake:8":3,"lake:9":3,"lake:10":3,"fossil:2":3,"fossil:3":2,"fossil:4":3,"fossil:5":3},"best":{"subway:1":3,"subway:2":3,"subway:3":3,"subway:4":3,"subway:5":3,"subway:6":3,"subway:7":3,"subway:8":3,"subway:9":3,"subway:10":3,"sewer:1":3,"sewer:2":3,"sewer:3":3,"sewer:4":3,"sewer:5":3,"sewer:6":3,"sewer:7":3,"sewer:8":3,"sewer:9":3,"sewer:10":3,"mine:1":3,"mine:2":3,"mine:3":3,"mine:4":3,"mine:5":3,"mine:6":3,"mine:7":3,"mine:8":3,"mine:9":3,"mine:10":3,"bunker:1":3,"bunker:2":3,"bunker:3":3,"bunker:4":3,"bunker:5":3,"bunker:6":3,"bunker:7":3,"bunker:8":3,"bunker:9":3,"bunker:10":3,"crystal:1":3,"crystal:2":3,"crystal:3":3,"crystal:4":3,"crystal:5":3,"crystal:6":3,"crystal:7":3,"crystal:8":3,"crystal:9":3,"crystal:10":3,"lake:1":3,"lake:2":3,"lake:3":3,"lake:4":3,"lake:5":3,"lake:6":3,"lake:7":3,"lake:8":3,"lake:9":3,"lake:10":3,"fossil:2":3,"fossil:3":2,"fossil:4":3,"fossil:5":3},"beaten":["deepgold","gulp_pump","crunch_tank","vault_bot","sleepy_golem","gold_sub"],"bonus":[],"notes":{"first":"2026-12-27","radio":"2026-12-27"},"home":"fossil","bonusOrder":"D207","rivals":{"egypt":{"met":true,"tent":true,"passed":true,"won":true},"china":{"met":true,"tent":true,"passed":true,"won":true},"polar":{"met":true,"tent":true,"passed":true,"won":true}}},"undergrid.collection.v1":{"counts":{},"seen":[],"tools":{},"known":[],"built":[],"coins":1200,"packed":[],"placed":{},"completed":[],"gems":40,"levels":{"miner":3,"handler":3,"medic":3,"diver":3,"demolition":3,"mechanic":3,"climber":3,"archaeologist":3},"upgrades":{"breath":1,"walk":1},"pet":{"warmed":0,"hatched":false},"house":null,"fainted":{},"skills":{},"skillUps":{},"bag":0},"undergrid.roster.v1":["miner","handler","medic","diver","demolition","mechanic","climber","archaeologist","nuri"]};
+            Object.keys(save).forEach(function (k) { localStorage.setItem(k, JSON.stringify(save[k])); });
+          }
+        } catch (e) { /* No storage in this browser: the game starts from its beginning. */ }
+      })();
+    </script>
+    <style>
+      @font-face { font-family: 'Trial Pixel'; src: url('./assets/fonts/pixel-bold.woff2') format('woff2'); font-display: block; }
+      #trial { position: fixed; inset: 0; z-index: 10; background: #0b0f1a; color: #f4ecd6; overflow: auto; touch-action: pan-y; display: flex; flex-direction: column; align-items: center;
+        font: 17px/1.55 system-ui, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; text-align: center; word-break: keep-all; }
+      #trial .pic { width: 100%; max-width: 480px; flex: 1 1 200px; min-height: 160px; background: linear-gradient(rgba(11,15,26,0) 78%, #0b0f1a), url('./cover.webp') center 88% / cover; image-rendering: pixelated; }
+      #trial .box { flex: 0 0 auto; padding: 6px 24px max(22px, env(safe-area-inset-bottom)); max-width: 432px; }
+      #trial h1 { font: 36px/1.2 'Trial Pixel', system-ui, sans-serif; color: #ffd166; margin: 0 0 6px; }
+      #trial p { margin: 0 0 14px; }
+      #trial ul { list-style: none; margin: 0 0 18px; padding: 12px 14px; border: 2px solid #3a4258; border-radius: 10px; background: #182034; text-align: left; }
+      #trial li { display: flex; gap: 12px; align-items: baseline; padding: 3px 0; }
+      #trial li b { font-size: 21px; font-weight: 800; color: #ffd166; flex: 0 0 52px; text-align: center; }
+      #trial button { font: 28px/1 'Trial Pixel', system-ui, sans-serif; width: 100%; padding: 18px 0; border: 0; border-radius: 10px; background: #ffd166; color: #1e1606; box-shadow: 0 5px 0 #a8791f; touch-action: manipulation; }
+      #trial button:disabled { background: #3a4258; color: #d5dbea; box-shadow: 0 5px 0 #232a3d; }
+      #trial button:enabled:active { transform: translateY(4px); box-shadow: 0 1px 0 #a8791f; }
+      #trial .small { font-size: 14px; color: #a7afc4; margin: 14px 0 0; }
+    </style>
+    <link rel="icon" href="data:," />
+    <style>
+      html, body {
+        margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+        background: #0b0d12; overscroll-behavior: none; touch-action: none;
+        -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+      }
+      body { position: fixed; inset: 0; }
+      /*
+       * viewport-fit=cover lets an edge-to-edge browser draw under the system bars, a notch, a punch-hole and the
+       * rounded corners: keep the game inside them. iOS and a recent Android WebView give env(); on Android the app's
+       * SystemBars plugin (Capacitor 8) also sets --safe-area-inset-* where the WebView's env() is not there yet.
+       */
+      #game {
+        position: absolute;
+        inset: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px)) max(env(safe-area-inset-right, 0px), var(--safe-area-inset-right, 0px)) max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px)) max(env(safe-area-inset-left, 0px), var(--safe-area-inset-left, 0px));
+      }
+      canvas { display: block; touch-action: none; }
+      .fatal {
+        position: fixed; inset: 0; margin: 0; padding: 24px; z-index: 20; overflow: auto; touch-action: pan-y;
+        background: #2a0d0d; color: #ffd7d7; font: 15px/1.5 ui-monospace, monospace; white-space: pre-wrap;
+      }
+      .fatal button {
+        display: block; margin: 0 0 20px; padding: 14px 28px; border: 0; border-radius: 8px;
+        background: #ffd7d7; color: #2a0d0d; font: 20px system-ui, sans-serif;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BEB8OUHY.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/appUpdate-DF7Iuq69.js">
+  </head>
+  <body>
+    <div id="game"></div>
+    <div id="trial">
+      <div class="pic"></div>
+      <div class="box">
+        <h1>탐험대 시험판</h1>
+        <p>새 그림과 새 조작을 먼저 해 봐요</p>
+        <ul>
+          <li><b>톡</b><span>그곳으로 가요</span></li>
+          <li><b>꾹</b><span>손가락을 따라 파요</span></li>
+          <li><b>상자</b><span>눌러야 열려요</span></li>
+        </ul>
+        <button type="button" disabled>불러오는 중</button>
+        <p class="small">7층 1번부터 해 보세요.<br />쓰던 앱의 기록은 바뀌지 않아요.</p>
+      </div>
+    </div>
+    <script>
+      // The game shows nothing while it loads (the app has its own first picture for that): the button counts the files
+      // in and opens once they are all here and the game has had a moment to draw its first screen.
+      var button = document.querySelector('#trial button');
+      var begun = Date.now(), last = -1, since = begun;
+      (function look() {
+        var now = Date.now(), files = performance.getEntriesByType('resource').length;
+        if (files !== last) { last = files; since = now; }
+        var ready = files >= 185 && now - since > 1500 && document.querySelector('#game canvas');
+        if (ready || now - begun > 60000) { button.disabled = false; button.textContent = '시작'; return; }
+        button.textContent = '불러오는 중 ' + Math.min(99, Math.round(files / 185 * 100)) + '%';
+        setTimeout(look, 200);
+      })();
+      button.addEventListener('click', function () {
+        document.getElementById('trial').remove();
+        // Android's browsers give the whole screen; an iPhone has no such thing for a page.
+        // A chat app's own browser may refuse, or answer with nothing: the game goes on in the page as it is.
+        try {
+          var asked = /Android/.test(navigator.userAgent) && document.documentElement.requestFullscreen && document.documentElement.requestFullscreen({ navigationUI: 'hide' });
+          if (asked && asked.catch) asked.catch(function () {});
+        } catch (e) { /* Not allowed here. */ }
+      });
+    </script>
+  </body>
+</html>
